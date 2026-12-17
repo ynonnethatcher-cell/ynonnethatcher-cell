@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Yvonne Thatcher
 
-<!--
-**ynonnethatcher-cell/ynonnethatcher-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineering learner & builder focused on writing clean, maintainable code, automated workflows, and practical tools.
 
-Here are some ideas to get you started:
+### Tech Stack & Tools
+- **Languages:** Python, JavaScript, SQL, Bash
+- **Workflow & Environment:** Git, GitHub, Linux / WSL, VS Code
+- **Focus Areas:** Backend development, scripting & automation, debugging, testing, and clear documentation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+- *Coming soon — building and documenting projects here.*
+
+### Connect
+- **LinkedIn:** https://www.linkedin.com/in/yvonne-thatcher-55b886453
+- **Email:** thatcheryvonne15@gmail.com
